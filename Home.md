@@ -37,9 +37,9 @@ icon a dialog box appears to the user to enter a name for the list. After that t
 
 under Saved Lists which can be entered by clicking on Saved lists button on the main activity as shown below.
 
-<a href="url"><img src="https://github.com/shokaabudi/Mylistfinal/blob/master/App%20bilder/Manual%20Save.png" align="center" height="350" width="250" ></a>
-<a href="url"><img src="https://github.com/shokaabudi/Mylistfinal/blob/master/App%20bilder/Main%20Screen.png" align="center" height="350" width="250" ></a>
-<a href="url"><img src="https://github.com/shokaabudi/Mylistfinal/blob/master/App%20bilder/Saved%20List.png" align="center" height="350" width="250" ></a>
+<a href="url"><img src="https://github.com/shokaabudi/Mylistfinal/blob/master/App%20bilder/Manual%20Save.png" align="center" height="350" width="220" ></a>
+<a href="url"><img src="https://github.com/shokaabudi/Mylistfinal/blob/master/App%20bilder/Main%20Screen.png" align="center" height="350" width="220" ></a>
+<a href="url"><img src="https://github.com/shokaabudi/Mylistfinal/blob/master/App%20bilder/Saved%20List.png" align="center" height="350" width="220" ></a>
 
 The last activity is Automatic list which can be entered by clicking on Automatic button located in the main
 
