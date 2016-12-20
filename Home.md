@@ -53,9 +53,9 @@ list. After the user has checked all the needed items a white "done" icon locate
 
 clicked so the shopping list with all the checked items is generated in a new activity. 
 
-<a href="url"><img src="https://github.com/shokaabudi/Mylistfinal/blob/master/App%20bilder/Auto%20List.png" align="center" height="350" width="250" ></a>
-<a href="url"><img src="https://github.com/shokaabudi/Mylistfinal/blob/master/App%20bilder/Auto%20Search.png" align="center" height="350" width="250" ></a>
-<a href="url"><img src="https://github.com/shokaabudi/Mylistfinal/blob/master/App%20bilder/Auto%20Float.png" align="center" height="350" width="250" ></a>
+<a href="url"><img src="https://github.com/shokaabudi/Mylistfinal/blob/master/App%20bilder/Auto%20List.png" align="center" height="350" width="220" ></a>
+<a href="url"><img src="https://github.com/shokaabudi/Mylistfinal/blob/master/App%20bilder/Auto%20Search.png" align="center" height="350" width="220" ></a>
+<a href="url"><img src="https://github.com/shokaabudi/Mylistfinal/blob/master/App%20bilder/Auto%20Float.png" align="center" height="350" width="220" ></a>
 
 This new activity has the same icons and features that exists in Manual activity.   
 
