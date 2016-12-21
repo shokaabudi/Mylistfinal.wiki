@@ -1,12 +1,6 @@
 My List 
 =======
-My List is an easy to use list App, that is ideal for grocery shopping due to its smart Auto sort, 
-
-search and save feature. 
-The main screen consists of three main buttons (Manual, Automatic 
-
-and Saved Lists), where each button when clicked it opens a new activity. 
-
+My List is an easy to use list App, that is ideal for grocery shopping due to its smart Auto sort, search and save feature. The main screen consists of three main buttons (Manual, Automatic and Saved Lists), where each button when clicked it opens a new activity. 
 
 <a href="url"><img src="https://github.com/shokaabudi/Mylistfinal/blob/master/App%20bilder/Main%20Screen.png" align="center" height="400" width="300" ></a>
 
