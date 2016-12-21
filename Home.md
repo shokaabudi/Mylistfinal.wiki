@@ -13,7 +13,7 @@ Each item in the list can be checked by a simple click on it, the check mark rep
 
 <a href="url"><img src="https://github.com/shokaabudi/Mylistfinal/blob/master/App%20bilder/Manual%20Delete.png" align="center" height="400" width="300" ></a>
 
-The third and the last icon located next to Delete icon is to save the list for future needs, by clicking on this icon a dialog box appears to the user to enter a name for the list. After that the list will be saved or listed under Saved Lists which can be entered by clicking on Saved lists button on the main activity as shown below.
+The third and the last icon located next to Delete icon is to save the list for future needs, by clicking on this icon a dialog box appears to the user to enter a name for the list. After that, the list will be saved or listed under Saved Lists which can be entered by clicking on Saved lists button on the main activity as shown below.
 
 <a href="url"><img src="https://github.com/shokaabudi/Mylistfinal/blob/master/App%20bilder/Manual%20Save.png" align="center" height="350" width="220" ></a>
 <a href="url"><img src="https://github.com/shokaabudi/Mylistfinal/blob/master/App%20bilder/Main%20Screen.png" align="center" height="350" width="220" ></a>
